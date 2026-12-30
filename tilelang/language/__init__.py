@@ -23,6 +23,8 @@ from tilelang.cuda.language import (  # noqa: F401
     gemm_blockscaled,
     gemm_sp,
     im2col,
+    block_absmax_f32,
+    local_absmax,
     reduce_absmax,
     reduce_max,
     reduce_min,

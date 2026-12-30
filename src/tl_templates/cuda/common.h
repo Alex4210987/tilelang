@@ -1962,3 +1962,5 @@ template <typename Dst, typename Src> TL_DEVICE Dst cast(Src x) {
 }
 
 } // namespace tl
+
+#include "packed_absmax.h"

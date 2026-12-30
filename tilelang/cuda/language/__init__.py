@@ -64,7 +64,7 @@ from tilelang.language.kernel import ClusterKernel, CUDASourceCodeKernel  # noqa
 # (unroll_factor). Semantics match the common versions; the extra keywords
 # are recorded on the op and consumed by the CUDA pipeline.
 from .kernel import Kernel  # noqa: F401
-from .reduce_op import reduce_absmax, reduce_max, reduce_min  # noqa: F401
+from .reduce_op import block_absmax_f32, local_absmax, reduce_absmax, reduce_max, reduce_min  # noqa: F401
 from tilelang.language.math_intrinsics import (  # noqa: F401
     __cos,
     __exp,
@@ -138,6 +138,8 @@ _CUDA_API_ALL = (
     "mbarrier_expect_tx",
     "mbarrier_wait_parity",
     "no_set_max_nreg",
+    "block_absmax_f32",
+    "local_absmax",
     "reduce_absmax",
     "reduce_max",
     "reduce_min",
