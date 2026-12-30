@@ -84,7 +84,7 @@ from tilelang.language.math_intrinsics import (  # noqa: F401
     ieee_mul,
     ieee_sub,
 )
-from .copy_op import copy, im2col  # noqa: F401
+from .copy_op import bulk_gather_rows, copy, im2col  # noqa: F401
 from .gemm_op import gemm, gemm_blockscaled, gemm_sp  # noqa: F401
 from .atomic import atomic_add  # noqa: F401
 from .loop import Parallel, Unroll, unroll  # noqa: F401
@@ -144,6 +144,7 @@ _CUDA_API_ALL = (
     "Parallel",
     "Unroll",
     "atomic_add",
+    "bulk_gather_rows",
     "copy",
     "gemm",
     "gemm_blockscaled",

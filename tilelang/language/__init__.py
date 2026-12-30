@@ -18,6 +18,7 @@ from tilelang.cuda.language import (  # noqa: F401
     Parallel,
     Unroll,
     atomic_add,
+    bulk_gather_rows,
     copy,
     gemm,
     gemm_blockscaled,
